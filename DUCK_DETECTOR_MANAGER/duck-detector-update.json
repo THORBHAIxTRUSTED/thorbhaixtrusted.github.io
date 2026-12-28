@@ -1,0 +1,12 @@
+{
+  "packageName": "com.eltavine.duckdetector",
+  "versionName": "Thor V2",
+  "versionCode": 1030012,
+  "releaseTag": "thor-v2",
+  "downloadUrl": "https://thorbhaixtrusted.github.io/DUCK_DETECTOR_MANAGER/downloads/DuckDetector-Thor-V2.apk",
+  "apkFileName": "DuckDetector-Thor-V2.apk",
+  "apkSha256": "4b3fc59adafc497effd801e7de58d3012400d173aa55dea02c1238c863f6fbf5",
+  "changelog": "Check for updates from About. Download updates with visible progress, verify the APK and signing certificate, and approve installation in Android.",
+  "releaseDate": "2026-12-28",
+  "updatedAt": "2026-12-28T04:56:27.806274+00:00"
+}
