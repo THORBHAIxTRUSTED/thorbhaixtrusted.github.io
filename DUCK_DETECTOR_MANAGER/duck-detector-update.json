@@ -1,12 +1,12 @@
 {
   "packageName": "com.eltavine.duckdetector",
-  "versionName": "Thor V2",
-  "versionCode": 1030012,
-  "releaseTag": "thor-v2",
-  "downloadUrl": "https://thorbhaixtrusted.github.io/DUCK_DETECTOR_MANAGER/downloads/DuckDetector-Thor-V2.apk",
-  "apkFileName": "DuckDetector-Thor-V2.apk",
-  "apkSha256": "4b3fc59adafc497effd801e7de58d3012400d173aa55dea02c1238c863f6fbf5",
-  "changelog": "Check for updates from About. Download updates with visible progress, verify the APK and signing certificate, and approve installation in Android.",
-  "releaseDate": "2026-12-28",
-  "updatedAt": "2026-12-28T04:56:27.806274+00:00"
+  "versionName": "Thor V3",
+  "versionCode": 1030013,
+  "releaseTag": "thor-v3",
+  "downloadUrl": "https://thorbhaixtrusted.github.io/DUCK_DETECTOR_MANAGER/downloads/DuckDetector-Thor-V3.apk",
+  "apkFileName": "DuckDetector-Thor-V3.apk",
+  "apkSha256": "0a13462b2f6aa355d2f4bf9b5c4271bf935a00fe2d8c0ed2b7daede63a035bb5",
+  "changelog": "Thor V3 updates the Miuix interface and improves WebUI callbacks, filesystem syncing during soft reboot, module permissions and SELinux policy reads.",
+  "releaseDate": "2027-01-01",
+  "updatedAt": "2027-01-01T17:36:53.520428+00:00"
 }
